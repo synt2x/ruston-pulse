@@ -1,0 +1,78 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="880" height="620" viewBox="0 0 880 620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c1a29"/>
+      <stop offset="100%" stop-color="#14131e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="35%">
+      <stop offset="0%" stop-color="#FFA476" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFA476" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <!-- window shadow/bg -->
+  <rect x="180" y="30" rx="18" ry="18" width="520" height="560" fill="#1a1826" filter="url(#shadow)"/>
+  <rect x="180" y="30" rx="18" ry="18" width="520" height="560" fill="url(#bg)"/>
+  <rect x="180" y="30" rx="18" ry="18" width="520" height="560" fill="url(#glow)"/>
+  <rect x="180" y="30" rx="18" ry="18" width="520" height="560" fill="none" stroke="#3a3752" stroke-width="1"/>
+
+  <!-- titlebar dots -->
+  <circle cx="204" cy="52" r="6" fill="#FF6B6B" opacity="0.9"/>
+  <circle cx="224" cy="52" r="6" fill="#FFD27D" opacity="0.9"/>
+  <circle cx="244" cy="52" r="6" fill="#72DFAA" opacity="0.9"/>
+  <text x="440" y="56" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#A9A3BC">Ruston Pulse</text>
+
+  <!-- header -->
+  <text x="440" y="110" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="5" fill="#A9A3BC">RUSTON PULSE</text>
+  <text x="440" y="136" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#6F6984">A calm focus timer that breathes with you.</text>
+
+  <!-- ring -->
+  <g transform="translate(440 290)">
+    <circle r="128" fill="#252335" fill-opacity="0.35"/>
+    <circle r="128" fill="none" stroke="#353248" stroke-width="10"/>
+    <circle r="128" fill="none" stroke="#FFA476" stroke-width="10"
+      stroke-linecap="round" stroke-dasharray="603 804" transform="rotate(-90)"/>
+    <circle r="142" fill="none" stroke="#FFA476" stroke-opacity="0.07" stroke-width="20"/>
+    <g transform="rotate(-90) rotate(270)">
+      <circle cx="128" cy="0" r="7" fill="#FFA476"/>
+      <circle cx="128" cy="0" r="3.2" fill="#FFE8D8"/>
+    </g>
+    <g transform="rotate(90)">
+      <circle cx="128" cy="0" r="9" fill="none" stroke="#72D9FF" stroke-width="2"/>
+      <circle cx="128" cy="0" r="4.5" fill="#72D9FF"/>
+    </g>
+    <text x="0" y="12" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="600" fill="#F2ECFF">18:42</text>
+    <text x="0" y="44" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="3" fill="#FFA476">IN FOCUS</text>
+    <text x="0" y="68" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" fill="#6F6984">space pause  ·  r reset</text>
+  </g>
+
+  <!-- presets -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">
+    <g transform="translate(272 470)">
+      <rect width="64" height="36" rx="10" fill="#252335" stroke="#3a3752"/>
+      <text x="32" y="23" text-anchor="middle" fill="#A9A3BC">5m</text>
+    </g>
+    <g transform="translate(346 470)">
+      <rect width="64" height="36" rx="10" fill="#252335" stroke="#3a3752"/>
+      <text x="32" y="23" text-anchor="middle" fill="#A9A3BC">15m</text>
+    </g>
+    <g transform="translate(420 470)">
+      <rect width="64" height="36" rx="10" fill="#FFA476" fill-opacity="0.18" stroke="#FFA476" stroke-opacity="0.7"/>
+      <text x="32" y="23" text-anchor="middle" fill="#FFA476">25m</text>
+    </g>
+    <g transform="translate(494 470)">
+      <rect width="64" height="36" rx="10" fill="#252335" stroke="#3a3752"/>
+      <text x="32" y="23" text-anchor="middle" fill="#A9A3BC">45m</text>
+    </g>
+  </g>
+
+  <!-- buttons -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">
+    <rect x="295" y="526" width="160" height="44" rx="12" fill="#FFA476"/>
+    <text x="375" y="553" text-anchor="middle" fill="#1a1412" font-weight="500">Pause</text>
+    <rect x="467" y="526" width="110" height="44" rx="12" fill="#252335" stroke="#3a3752"/>
+    <text x="522" y="553" text-anchor="middle" fill="#F2ECFF">Reset</text>
+  </g>
+</svg>

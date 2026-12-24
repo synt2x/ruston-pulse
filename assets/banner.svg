@@ -1,0 +1,64 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c1a29"/>
+      <stop offset="100%" stop-color="#12111b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="35%">
+      <stop offset="0%" stop-color="#FFA476" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFA476" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="30%" cy="60%" r="25%">
+      <stop offset="0%" stop-color="#D7A1FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D7A1FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="72%" cy="55%" r="20%">
+      <stop offset="0%" stop-color="#72D9FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#72D9FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#glow)"/>
+  <rect width="1200" height="380" fill="url(#glow2)"/>
+  <rect width="1200" height="380" fill="url(#glow3)"/>
+
+  <!-- subtle grid dots -->
+  <g fill="#F2ECFF" opacity="0.035">
+    <defs><pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1"/></pattern></defs>
+    <rect width="1200" height="380" fill="url(#dots)"/>
+  </g>
+
+  <!-- ring -->
+  <g transform="translate(600 175)">
+    <circle r="118" fill="none" stroke="#353248" stroke-width="10"/>
+    <circle r="118" fill="none" stroke="#FFA476" stroke-width="10"
+      stroke-linecap="round" stroke-dasharray="556 741" stroke-dashoffset="0"
+      transform="rotate(-90)"/>
+    <circle r="132" fill="none" stroke="#FFA476" stroke-opacity="0.08" stroke-width="18"/>
+    <!-- end cap glow -->
+    <g transform="rotate(-90) rotate(270)">
+      <circle cx="118" cy="0" r="7" fill="#FFA476"/>
+      <circle cx="118" cy="0" r="3.5" fill="#FFE8D8"/>
+    </g>
+    <!-- handle -->
+    <g transform="rotate(90)">
+      <circle cx="118" cy="0" r="9" fill="none" stroke="#72D9FF" stroke-width="2"/>
+      <circle cx="118" cy="0" r="4.5" fill="#72D9FF"/>
+    </g>
+    <!-- inner -->
+    <circle r="96" fill="#252335" fill-opacity="0.55"/>
+    <text x="0" y="10" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="56" font-weight="600" fill="#F2ECFF">25:00</text>
+    <text x="0" y="42" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="3" fill="#FFA476">IN FOCUS</text>
+  </g>
+
+  <!-- title -->
+  <text x="600" y="338" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8" fill="#F2ECFF">RUSTON PULSE</text>
+  <text x="600" y="364" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#A9A3BC">A calm focus timer that breathes with you.</text>
+
+  <!-- corner labels -->
+  <text x="40" y="48" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="3" fill="#6F6984">RUSTONOS</text>
+  <text x="1160" y="48" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#6F6984">RUST · NATIVE · CROSS-PLATFORM</text>
+</svg>
