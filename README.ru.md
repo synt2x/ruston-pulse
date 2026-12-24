@@ -55,8 +55,8 @@
 | Платформа | Файл | Примечание |
 | :--- | :--- | :--- |
 | **Windows** | `ruston-pulse-windows-x86_64.exe` | Скачайте и запустите. При первом запуске Windows SmartScreen может попросить подтверждение. |
-| **macOS** | `ruston-pulse-macos-x86_64` / `ruston-pulse-macos-aarch64` | Сделайте файл исполняемым: `chmod +x ./ruston-pulse-macos-*`, затем запустите. |
-| **Linux** | `ruston-pulse-linux-x86_64` | Сделайте файл исполняемым: `chmod +x ./ruston-pulse-linux-x86_64`, затем запустите. |
+| **macOS** | Сборка из исходников (см. ниже) | Нативная сборка через Cargo, работает на Intel и Apple Silicon. |
+| **Linux** | Сборка из исходников (см. ниже) | Установите системные зависимости, затем соберите через Cargo. |
 
 ### Сборка из исходников
 
@@ -184,3 +184,4 @@ Cargo.toml    пакет + release-профиль (LTO, strip, opt-level=z)
 <p align="center">
   <sub>{ Ruston Pulse — спокойный фокус-таймер семьи RustonOS — маленькие инструменты, видимый результат. }</sub>
 </p>
+

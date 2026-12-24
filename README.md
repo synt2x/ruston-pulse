@@ -55,8 +55,8 @@ Grab the latest binary for your platform from **[Releases](https://github.com/sy
 | Platform | File | Notes |
 | :--- | :--- | :--- |
 | **Windows** | `ruston-pulse-windows-x86_64.exe` | Download and run. Windows SmartScreen may ask to confirm the first launch. |
-| **macOS** | `ruston-pulse-macos-x86_64` / `ruston-pulse-macos-aarch64` | Make executable: `chmod +x ./ruston-pulse-macos-*`, then run. |
-| **Linux** | `ruston-pulse-linux-x86_64` | Make executable: `chmod +x ./ruston-pulse-linux-x86_64`, then run. |
+| **macOS** | Build from source (see below) | Native build via Cargo, works on Intel and Apple Silicon. |
+| **Linux** | Build from source (see below) | Install system deps, then build via Cargo. |
 
 ### Build from source
 
@@ -184,3 +184,4 @@ The app keeps the logic small and local: a plain state machine (`Idle → Runnin
 <p align="center">
   <sub>{ Ruston Pulse — a calm focus timer for the RustonOS family — small tools, visible results. }</sub>
 </p>
+
