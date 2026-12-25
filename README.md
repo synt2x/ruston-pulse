@@ -3,10 +3,6 @@
 </div>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.ru.md">Русский</a>
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&pause=1400&color=FFA476&center=true&vCenter=true&width=760&lines=A+calm+focus+timer+that+breathes+with+you.;Drag+the+ring.+Scroll+to+nudge.+Press+Space.;Rust%2C+egui%2C+one+small+native+binary.;Focus%2C+visible." alt="Typing SVG" />
 </p>
 
