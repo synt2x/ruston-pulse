@@ -172,7 +172,6 @@ The app keeps the logic small and local: a plain state machine (`Idle → Runnin
 - **Author** - [Yaroslav (synt2x)](https://github.com/synt2x)
 - **Organization** - [@Mentetiq](https://github.com/Mentetiq)
 - **Releases** - [synt2x/ruston-pulse/releases](https://github.com/synt2x/ruston-pulse/releases)
-- **Русская версия** - [README.ru.md](README.ru.md)
 - **License** - [MIT](LICENSE)
 
 ---
